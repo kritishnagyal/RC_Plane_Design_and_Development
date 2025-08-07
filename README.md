@@ -77,13 +77,6 @@ The workshop provided a deep insight into the design and fabrication of RC aircr
 
 ---
 
-## 📄 Report
-
-The full detailed report is available here: [Report_RC_Plane.pdf](./Report_RC_Plane.pdf)
-
----
-
 ## 👨‍💻 Prepared By
 
-**Team C-17 Globmaster**  
-Date: January 15, 2025
+**Team Captain,  C-17 Globmaster**  
